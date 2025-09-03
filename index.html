@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gestionnaire de Transactions</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="apple-touch-icon" href="/app-icon.png" />
+    <link rel="shortcut icon" href="/app-icon.png" />
+    <link rel="manifest" href="/manifest.json" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Mon Solde</h1>
+      <div class="balance" id="balance">0</div>
+
+      <form id="transaction-form">
+        <input
+          type="text"
+          id="amount"
+          placeholder="Entrez le montant (+/-)"
+          required
+        />
+        <small>Exemple : "+100" pour +100 000 F CFA</small>
+        <button type="submit">Enregistrer</button>
+      </form>
+
+      <button id="export-button">Copier le rapport</button>
+
+      <div class="transactions-list">
+        <h2>Historique des Transactions</h2>
+        <ul id="transactions"></ul>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
